@@ -41,7 +41,7 @@
     "@babel/preset-env": "8.1.4",
     "@eslint/eslintrc": "3.3.7",
     "@rollup/plugin-babel": "7.2.0",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "eslint-config-dev": "3.3.1",
     "postcss": "8.5.34",
     "postcss-tape": "6.0.1",
