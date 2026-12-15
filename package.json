@@ -36,8 +36,8 @@
     "caniuse-lite": "^1.0.30000655"
   },
   "devDependencies": {
-    "@babel/core": "8.1.5",
-    "@babel/eslint-parser": "8.1.5",
+    "@babel/core": "8.1.7",
+    "@babel/eslint-parser": "8.1.7",
     "@babel/preset-env": "8.1.5",
     "@eslint/eslintrc": "3.3.7",
     "@rollup/plugin-babel": "7.2.1",
